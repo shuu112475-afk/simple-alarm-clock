@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alarm Clock</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="clock-card">
+      <div class="current-time" id="currentTime">00:00:00</div>
+      <div class="current-date" id="currentDate"></div>
+    </div>
+
+    <div class="alarm-card">
+      <h2 class="section-title">アラーム設定</h2>
+
+      <div class="alarm-input-group">
+        <input type="time" id="alarmTime" class="time-input">
+        <button id="addAlarmBtn" class="btn btn-primary">追加</button>
+      </div>
+
+      <ul class="alarm-list" id="alarmList">
+        <li class="empty-state">アラームがありません</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="ring-overlay" id="ringOverlay">
+    <div class="ring-modal">
+      <div class="ring-icon">⏰</div>
+      <div class="ring-time" id="ringTime"></div>
+      <p>アラームの時刻です！</p>
+      <button class="btn btn-stop" id="stopBtn">止める</button>
+    </div>
+  </div>
+
+  <audio id="alarmAudio" loop>
+    <source src="data:audio/wav;base64," type="audio/wav">
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
